@@ -68,7 +68,7 @@ All required sections from the assignment have been implemented:
 ## 🌐 Live Demo
 
 The project is deployed using **Netlify**:  
-🔗 **Live Site:** https://your-mintlify-docs-clone.netlify.app/
+🔗 **Live Site:** [https://your-mintlify-docs-clone.netlify.app/](https://mintilfy-landing-page-clone.netlify.app/)
 
 Brand reference used:  
 🔗 https://brandfetch.com/mintlify.com
